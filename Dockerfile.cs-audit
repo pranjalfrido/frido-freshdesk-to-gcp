@@ -1,0 +1,11 @@
+FROM python:3.11-slim
+
+WORKDIR /app
+
+COPY requirements.txt .
+RUN pip install --no-cache-dir -r requirements.txt
+RUN pip install --no-cache-dir pandas openpyxl
+
+COPY cs_audit_pipeline.py .
+
+CMD ["python", "-u", "cs_audit_pipeline.py"]

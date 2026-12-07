@@ -1,0 +1,19 @@
+﻿# Secrets & credentials
+sa_key.json
+.env
+env.yaml
+env_flags.yaml
+env_vars.yaml
+credentials.json
+*.pem
+*.p12
+*.pfx
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# OS
+.DS_Store
+Thumbs.db

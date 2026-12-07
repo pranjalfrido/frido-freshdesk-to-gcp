@@ -1,0 +1,12 @@
+steps:
+  - name: 'gcr.io/cloud-builders/docker'
+    args:
+      - build
+      - -f
+      - Dockerfile.daily
+      - -t
+      - gcr.io/frido-429506/freshdesk-daily:latest
+      - .
+
+images:
+  - gcr.io/frido-429506/freshdesk-daily:latest

@@ -1,0 +1,5 @@
+steps:
+  - name: 'gcr.io/cloud-builders/docker'
+    args: ['build', '-t', 'gcr.io/frido-429506/freshdesk-patch-sep30', '-f', 'Dockerfile.patch', '.']
+images:
+  - 'gcr.io/frido-429506/freshdesk-patch-sep30'

@@ -1,0 +1,5 @@
+steps:
+  - name: 'gcr.io/cloud-builders/docker'
+    args: ['build', '-t', 'gcr.io/frido-429506/freshdesk-gap-fill', '-f', 'Dockerfile.gapfill', '.']
+images:
+  - 'gcr.io/frido-429506/freshdesk-gap-fill'

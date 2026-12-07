@@ -1,0 +1,12 @@
+steps:
+  - name: 'gcr.io/cloud-builders/docker'
+    args:
+      - build
+      - -f
+      - Dockerfile.cs-audit
+      - -t
+      - gcr.io/frido-429506/cs-audit-pipeline:latest
+      - .
+
+images:
+  - gcr.io/frido-429506/cs-audit-pipeline:latest

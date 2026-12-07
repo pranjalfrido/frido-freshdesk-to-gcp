@@ -1,0 +1,12 @@
+steps:
+  - name: 'gcr.io/cloud-builders/docker'
+    args:
+      - build
+      - -f
+      - Dockerfile.agent-activity
+      - -t
+      - gcr.io/frido-429506/freshdesk-agent-activity:latest
+      - .
+
+images:
+  - gcr.io/frido-429506/freshdesk-agent-activity:latest
